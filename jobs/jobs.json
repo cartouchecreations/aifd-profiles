@@ -1,0 +1,451 @@
+{
+  "week_of": "2026-12-16",
+  "checked": "2026-12-16",
+  "note": {
+    "title": "The AI tool makers are hiring, and they pay well",
+    "text": "Seven of the 30 roles are at companies that make AI video tools: Runway (2), Higgsfield, Luma, LTX, HeyGen and Pika. Five of them list pay, from $100K to $260K a year, and the three highest ceilings on the whole list are Runway's two roles and Higgsfield's. Pika and LTX both want one person who makes the AI videos and also runs the channel."
+  },
+  "jobs": [
+    {
+      "company": "WEMADE PLAY",
+      "title": "AI Video Editor (Mobile Game)",
+      "tags": [
+        "Remote, Korea hours (posted for Vietnam-based workers, pay in VND)",
+        "Full-time, Mon to Fri",
+        "Game ads"
+      ],
+      "pay": "VND 14M - 18M / month (Specialist), VND 20M - 24M (Senior)",
+      "summary": "Make AI-generated promo videos and short-form assets for the Anipang 2, 3 and 4 mobile games with the marketing team. Posted by VietAssist, a remote-hiring service that names the employer; the full JD sits behind a VietAssist login.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:groupPost:9893939-7538834455508197376/",
+      "source": "LinkedIn",
+      "found": "2026-12-16"
+    },
+    {
+      "company": "Mise Creative",
+      "title": "Generative Artist",
+      "tags": [
+        "Remote, US or European time zones",
+        "Freelance, days to about a month per project",
+        "Film & ads",
+        "Still open"
+      ],
+      "pay": "$70 - $90 / hour",
+      "summary": "A director-led studio making cinematic work with generative AI, live action and VFX. Wants a storytelling portfolio and Veo, Runway, Seedance, Kling, Luma, ComfyUI or Higgsfield, plus After Effects, Premiere and Photoshop. Apply by email: ms@misecreative.ai.",
+      "url": "https://www.linkedin.com/posts/ai-filmmaking-mise-en-sc%C3%A8ne-share-7535821512981889039-ein4/",
+      "source": "LinkedIn",
+      "found": "2026-12-09"
+    },
+    {
+      "company": "Carpe Diem",
+      "title": "AI UGC Video Editor",
+      "tags": [
+        "Remote",
+        "Monthly retainer",
+        "Ads",
+        "Still open"
+      ],
+      "pay": "$1,500 / month retainer",
+      "summary": "An editing agency for direct-to-consumer brands. Turn AI UGC footage into 9:16 ads with strong hooks, clean captions and tight pacing. Apply by leaving your portfolio in the post comments, not by DM.",
+      "url": "https://www.linkedin.com/posts/dante-nguyen-editor_hiring-ai-ugc-video-editor-remote-pay-share-7535707470665752576-BTwn/",
+      "source": "LinkedIn",
+      "found": "2026-12-09"
+    },
+    {
+      "company": "Runway",
+      "title": "Research, Motion Designer",
+      "tags": [
+        "Remote, or New York / San Francisco / Seattle",
+        "Full-time",
+        "Tool maker",
+        "Still open"
+      ],
+      "pay": "$200K - $260K",
+      "summary": "Make motion studies and concept demos for Runway Labs that show how new AI video and world-model research could become real tools. A strong motion portfolio is the main ask.",
+      "url": "https://jobs.ashbyhq.com/runway-ml/08647ea7-af95-42cc-9e41-5cedba9c839e",
+      "source": "Runway careers",
+      "found": "2026-12-02"
+    },
+    {
+      "company": "Runway",
+      "title": "Creative Workflow Architect (Fluent in Japanese)",
+      "tags": [
+        "Remote, North America (west coast) or UK",
+        "Full-time",
+        "Tool maker",
+        "Still open"
+      ],
+      "pay": "$160K - $210K",
+      "summary": "Push Runway's models with your own workflows and build demos and content for enterprise customers in Japan. Full bilingual Japanese and English required.",
+      "url": "https://jobs.ashbyhq.com/runway-ml/6da9edec-0ad7-4871-b51f-cc2714688d91",
+      "source": "Runway careers",
+      "found": "2026-12-02"
+    },
+    {
+      "company": "Canibuild",
+      "title": "Creative Lead (AI-native)",
+      "tags": [
+        "Remote, US or Australia",
+        "Full-time",
+        "Brand video",
+        "Still open"
+      ],
+      "pay": "",
+      "summary": "Own all creative for a construction software brand and make finished video and imagery with frontier AI video and image models: product demos, launch videos, social cuts, AI avatar and voiceover work.",
+      "url": "https://www.linkedin.com/jobs/view/4496554320",
+      "source": "LinkedIn",
+      "found": "2026-12-02"
+    },
+    {
+      "company": "Forbes Advisor",
+      "title": "Director, AI Creative",
+      "tags": [
+        "Remote (US listing, Wilmington, DE)",
+        "Full-time",
+        "Ads",
+        "Still open"
+      ],
+      "pay": "",
+      "summary": "Build the team and systems that make high volumes of generative ads for paid social, from script to finished video. Needs 2+ years hands-on in generative video and a reel of AI work that ran as paid creative.",
+      "url": "https://www.linkedin.com/jobs/view/4460121885",
+      "source": "LinkedIn",
+      "found": "2026-11-25"
+    },
+    {
+      "company": "Motion Media",
+      "title": "AI Animator / Motion Designer",
+      "tags": [
+        "Remote (weekend availability required)",
+        "Full-time",
+        "Social video",
+        "Still open"
+      ],
+      "pay": "",
+      "summary": "Run the motion side of a social media team: graphics, style, concepts and scripts. Must be strong with Claude and Claude Code and able to build AI workflows with MCPs and API connections. Portfolio required.",
+      "url": "https://www.linkedin.com/posts/synvia-career-jobs-share-7535969065404645377-hGvX/",
+      "source": "LinkedIn",
+      "found": "2026-12-09"
+    },
+    {
+      "company": "Apex Media",
+      "title": "AI Video Editor",
+      "tags": [
+        "Remote",
+        "Long-term",
+        "Ads",
+        "Still open"
+      ],
+      "pay": "",
+      "summary": "AI video ads for DTC and e-commerce brands: realistic AI UGC, AI mini-dramas, Pixar-style animation and AI song ads. AI specialists only; send your best AI video work by DM.",
+      "url": "https://www.linkedin.com/posts/verners-zalaks-573191203_hiring-aivideoeditor-aifilmmaking-share-7534755632537563136-40Y0/",
+      "source": "LinkedIn",
+      "found": "2026-12-09"
+    },
+    {
+      "company": "Loka15 Studios",
+      "title": "AI Filmmaker",
+      "tags": [
+        "Remote, or on site in Hyderabad, India",
+        "Studio role",
+        "Microdramas & features",
+        "Still open"
+      ],
+      "pay": "",
+      "summary": "A studio making AI microdramas and animated and photoreal feature films. Seedance is the main tool; Blender and Unreal are a bonus. Apply through the form in the post.",
+      "url": "https://www.linkedin.com/posts/abhinay-yanala_were-hiring-ai-filmmakers-at-loka15-studios-share-7533855740382543872-GeNe/",
+      "source": "LinkedIn",
+      "found": "2026-12-09"
+    },
+    {
+      "company": "Eye Media Productions",
+      "title": "AI Video Editor (Intermediate)",
+      "tags": [
+        "Remote, India only",
+        "Full-time or freelance",
+        "Ads & short stories",
+        "Still open"
+      ],
+      "pay": "",
+      "summary": "Edit AI-led ads and short stories for a studio that makes 1,200+ minutes of AI content a month. Strong basics and a good eye matter more than a fancy reel.",
+      "url": "https://www.linkedin.com/posts/ishan-bhatnagar-646865216_hiring-aivideo-videoeditor-share-7536001666278432768--tdK/",
+      "source": "LinkedIn",
+      "found": "2026-12-09"
+    },
+    {
+      "company": "Zudieu",
+      "title": "AI Video Editor",
+      "tags": [
+        "Remote, India",
+        "Immediate start",
+        "Ads",
+        "Still open"
+      ],
+      "pay": "₹40,000 - ₹50,000 / month + bonus",
+      "summary": "AI video for direct-to-consumer brands. Hands-on Higgsfield and Claude experience required.",
+      "url": "https://www.linkedin.com/posts/hiring-aivideoeditor-higgsfieldai-share-7533794809744879616-FNPU/",
+      "source": "LinkedIn",
+      "found": "2026-12-02"
+    },
+    {
+      "company": "Dragons Group",
+      "title": "Video Motion & Editor, US Social",
+      "tags": [
+        "New York, NY (hybrid)",
+        "Full-time, 3 to 5 years experience",
+        "Brand content"
+      ],
+      "pay": "",
+      "summary": "A creative agency's mix of product animation, narrative live-action editing and original AI-generated worlds for US wellness and lifestyle brands. Wants After Effects, Premiere and hands-on generative image and video tools.",
+      "url": "https://www.linkedin.com/jobs/view/4501810474",
+      "source": "LinkedIn",
+      "found": "2026-12-16"
+    },
+    {
+      "company": "Pika",
+      "title": "YouTube Content Creator and Channel Manager",
+      "tags": [
+        "Palo Alto, CA (HQ)",
+        "Full-time or part-time, 20 to 40 hours a week",
+        "Tool maker"
+      ],
+      "pay": "",
+      "summary": "Build Pika's YouTube channel and make three finished AI videos a week, from script and prompting to narration and edit. You don't have to be on camera; an AI presenter is fine. Wants proof you have grown a channel.",
+      "url": "https://jobs.ashbyhq.com/pika/b9fdb9fb-dfe0-4774-9396-27de3d2d54b4",
+      "source": "Pika careers",
+      "found": "2026-12-16"
+    },
+    {
+      "company": "Piping Rock Health Products",
+      "title": "AI Creative Video Specialist",
+      "tags": [
+        "Bohemia, NY",
+        "Full-time",
+        "Ads",
+        "Still open"
+      ],
+      "pay": "$70K - $130K",
+      "summary": "Concept, script, prompt and produce original video ads for a group of wellness and supplement brands, using Higgsfield, Seedance, Claude and ChatGPT. They say plainly it is not a social media or traditional editing job.",
+      "url": "https://www.linkedin.com/jobs/view/4496485376",
+      "source": "LinkedIn",
+      "found": "2026-12-09"
+    },
+    {
+      "company": "LTX (Lightricks)",
+      "title": "AI Video Creator & Social Media Manager",
+      "tags": [
+        "New York, NY or San Francisco, CA (two listings)",
+        "Full-time",
+        "Tool maker",
+        "Still open"
+      ],
+      "pay": "$100K - $140K + stock options",
+      "summary": "Make LTX's demos, tutorials and launch videos with traditional production and generative AI, run its social channels, and recruit filmmakers and AI creators for partnerships. Wants an editing portfolio and generative video in your own work.",
+      "url": "https://ltx.io/careers/position?gh_jid=8961911002",
+      "source": "LTX careers",
+      "found": "2026-12-09"
+    },
+    {
+      "company": "Luma AI",
+      "title": "Editor + Motion Graphics (Dream Lab)",
+      "tags": [
+        "Los Angeles, CA (hybrid)",
+        "Full-time",
+        "Tool maker",
+        "Still open"
+      ],
+      "pay": "$126K - $147K + equity",
+      "summary": "Cut how Luma and its Dream Lab studio show up on screen: social cuts, behind-the-scenes reels, tutorials and original scripted pieces. Heavy on motion graphics built from scratch and frame-accurate tracking.",
+      "url": "https://jobs.ashbyhq.com/lumaai/6e7d4b86-b359-43a7-bd75-c9efce10d5ad",
+      "source": "Luma careers",
+      "found": "2026-12-09"
+    },
+    {
+      "company": "HeyGen",
+      "title": "AI Video Creator",
+      "tags": [
+        "Los Angeles or San Francisco (in office)",
+        "Full-time contract, may convert",
+        "Tool maker",
+        "Still open"
+      ],
+      "pay": "",
+      "summary": "Produce HeyGen's platform demos, campaign and social videos from concept to final cut, with HeyGen avatars and HyperFrames at the center and other video models feeding them. A generative video portfolio is required.",
+      "url": "https://job-boards.greenhouse.io/heygen/jobs/5265289007",
+      "source": "HeyGen careers",
+      "found": "2026-12-09"
+    },
+    {
+      "company": "Phenom",
+      "title": "Studio Production Specialist, AI Video & Digital Content",
+      "tags": [
+        "Horsham, PA",
+        "Full-time",
+        "Corporate video",
+        "Still open"
+      ],
+      "pay": "$65,000 - $75,000",
+      "summary": "Plan, film, edit and deliver internal video for an HR-tech company from its own studio and control room, with an AI-forward approach to production.",
+      "url": "https://www.linkedin.com/jobs/view/4490786800",
+      "source": "LinkedIn",
+      "found": "2026-12-09"
+    },
+    {
+      "company": "Higgsfield AI",
+      "title": "Forward Deployed Creative",
+      "tags": [
+        "Los Angeles, CA (hybrid)",
+        "Full-time",
+        "Tool maker",
+        "Still open"
+      ],
+      "pay": "$125K - $200K + equity",
+      "summary": "Turn enterprise briefs into demos and pilots made with Higgsfield, and build the AI workflows clients take into real production.",
+      "url": "https://jobs.ashbyhq.com/higgsfieldai/9fcc21c0-e095-444a-85ca-bfcc9127eaf6",
+      "source": "Higgsfield careers",
+      "found": "2026-11-11"
+    },
+    {
+      "company": "Fox Entertainment (FoxNXT)",
+      "title": "AI Supervisor, Scripted",
+      "tags": [
+        "Los Angeles, CA (on site)",
+        "Full-time",
+        "Film & TV",
+        "Still open"
+      ],
+      "pay": "$114K - $150K",
+      "summary": "Supervise AI on Fox's scripted productions inside FoxNXT, its innovation unit. A network-level AI filmmaking job.",
+      "url": "https://www.linkedin.com/jobs/view/4473068103",
+      "source": "LinkedIn",
+      "found": "2026-11-11"
+    },
+    {
+      "company": "Amazon MGM Studios (AI Studio)",
+      "title": "Compositor, Lead Compositor, Comp Supervisor",
+      "tags": [
+        "Culver City, CA (on site, LA area only)",
+        "In-house",
+        "Film & TV",
+        "Still open"
+      ],
+      "pay": "",
+      "summary": "Compositing for film and TV content made with generative AI plus traditional VFX. Nuke shot work is the core; AI imagery experience is a big plus. Apply by email with your reel, not by DM.",
+      "url": "https://www.linkedin.com/posts/alexcancado_hiring-compositing-nuke-share-7531445817719631872-WJg3/",
+      "source": "LinkedIn",
+      "found": "2026-12-02"
+    },
+    {
+      "company": "Amazon MGM Studios (AI Studio)",
+      "title": "GenAI Specialist",
+      "tags": [
+        "Culver City, CA (on site)",
+        "Full-time",
+        "Film & TV",
+        "Still open"
+      ],
+      "pay": "",
+      "summary": "Generative AI plus traditional VFX and filmmaking for film and TV content. CV and portfolio to the email in the post, not by DM.",
+      "url": "https://www.linkedin.com/posts/alexcancado_hiring-genai-generativeai-share-7526384501493641216-AWYu/",
+      "source": "LinkedIn",
+      "found": "2026-11-11"
+    },
+    {
+      "company": "Al Yousuf Motors",
+      "title": "AI Video Editor & Creative Content Producer",
+      "tags": [
+        "Dubai, UAE",
+        "Full-time, 3 to 5 years experience",
+        "Brand video"
+      ],
+      "pay": "AED 7,000 - 8,000 / month",
+      "summary": "Promo videos, commercials and product films for motorcycles, marine products and ATVs, mixing real shoots with Runway, Kling, Veo, Midjourney or Higgsfield. Showreel is mandatory; CV and reel to hrservices@alyousuf.com.",
+      "url": "https://www.linkedin.com/posts/venu-bandi-74a2011b_hiring-ai-video-editor-creative-content-share-7538837845940236288-seSz/",
+      "source": "LinkedIn",
+      "found": "2026-12-16"
+    },
+    {
+      "company": "AIgency AI Studio",
+      "title": "AI Video Creator",
+      "tags": [
+        "Gurugram, India",
+        "Full-time, 3+ years experience",
+        "Ads"
+      ],
+      "pay": "Up to ₹15 LPA",
+      "summary": "Turn briefs, scripts and storyboards into finished AI video ads with Higgsfield, Runway, Kling, Veo, Seedance, Nano Banana or ElevenLabs, keeping characters and products consistent. Send resume and portfolio by DM to the poster.",
+      "url": "https://www.linkedin.com/posts/sathiya-s-669795368_hiring-aivideocreator-aigeneratedvideo-share-7538860954931949568-BVCT/",
+      "source": "LinkedIn",
+      "found": "2026-12-16"
+    },
+    {
+      "company": "Story TV",
+      "title": "AI Filmmaker",
+      "tags": [
+        "Bengaluru, India (work from office)",
+        "Full-time",
+        "Microdramas"
+      ],
+      "pay": "",
+      "summary": "Make AI-generated films and AI microdramas with strong cinematic storytelling. Hands-on AI filmmaking experience required; apply through the form linked in the post.",
+      "url": "https://www.linkedin.com/posts/rajat-singh-b50a01124_were-hiring-ai-filmmakers-story-tv-story-share-7538266461434425346-I_pj/",
+      "source": "LinkedIn",
+      "found": "2026-12-16"
+    },
+    {
+      "company": "Project 1.6",
+      "title": "Motion Graphics Designer (with AI animation)",
+      "tags": [
+        "Bengaluru, India (HSR, on site)",
+        "Full-time",
+        "Brand films"
+      ],
+      "pay": "",
+      "summary": "A branding studio wants logo and packaging reveals, launch films and campaign assets, combining After Effects with Higgsfield, ElevenLabs, HeyGen and other AI video tools. Showreel and portfolio to design@projectonepointsix.com.",
+      "url": "https://www.linkedin.com/posts/svarsharao_hiring-names-identities-ugcPost-7538507341487525903-a_Ku/",
+      "source": "LinkedIn",
+      "found": "2026-12-16"
+    },
+    {
+      "company": "Neural Surge AI",
+      "title": "AI Animator / Content Creator, and Creative AI Animator & Film Director",
+      "tags": [
+        "Lahore, Pakistan (on site)",
+        "Walk-in interviews Dec 21 to 23",
+        "Animation & film"
+      ],
+      "pay": "",
+      "summary": "Two roles: an AI animator with about 6 months of experience and an AI animator and film director with 1 to 2 years. Walk in with your resume and portfolio, 10:00 to 4:30, Etihad Town Phase 1.",
+      "url": "https://www.linkedin.com/posts/hiring-aianimation-filmdirector-share-7538862113180610560-k_pM/",
+      "source": "LinkedIn",
+      "found": "2026-12-16"
+    },
+    {
+      "company": "Chakor",
+      "title": "AI Video Creator / Editor",
+      "tags": [
+        "Lahore, Pakistan (on site, 12 PM to 9 PM)",
+        "Full-time, 2 to 4 years experience",
+        "Ads & explainers"
+      ],
+      "pay": "",
+      "summary": "AI-powered ads, SaaS demos and explainers with Higgsfield, Veo, Runway and Premiere Pro, plus automating the creative workflow. Portfolio required; apply link is in the post comments.",
+      "url": "https://www.linkedin.com/posts/hussain-syed-49228898_hiring-contentmarketing-aivideo-share-7538899481677914112-ez6d/",
+      "source": "LinkedIn",
+      "found": "2026-12-16"
+    },
+    {
+      "company": "Cineflix",
+      "title": "AI Artist, AI Production Unit",
+      "tags": [
+        "Toronto, Canada (hybrid)",
+        "1-year contract, may go full-time",
+        "Film & TV",
+        "Still open"
+      ],
+      "pay": "CAD 90,000 - 110,000 / year",
+      "summary": "Make finished AI video elements for real TV productions with Runway, Seedance, Kling and open-source models. A reel of your AI video work is required.",
+      "url": "https://cineflix.bamboohr.com/careers/106",
+      "source": "Cineflix careers",
+      "found": "2026-11-25"
+    }
+  ]
+}

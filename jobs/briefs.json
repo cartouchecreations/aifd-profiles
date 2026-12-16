@@ -1,0 +1,43 @@
+{
+ "built": "2026-12-16",
+ "source": "Website Pages/jobs-gigs-page.html (#briefs)",
+ "page": "https://aifilmmakersdirectory.com/pages/jobs-gigs#briefs",
+ "briefs": [
+  {
+   "id": "001",
+   "company": "New Delphi Media",
+   "title": "Promo video for a new comic book universe",
+   "tags": [
+    "Social / UGC",
+    "$450 - $600",
+    "Deadline Dec 20"
+   ],
+   "pay": "$450 - $600",
+   "summary": "One 30 to 60 second AI video promoting the launch of a new comic book universe, made for social."
+  },
+  {
+   "id": "002",
+   "company": "IGM Media",
+   "title": "Gen AI and hybrid AI entertainment projects",
+   "tags": [
+    "Entertainment",
+    "$10,000+",
+    "Deadline flexible"
+   ],
+   "pay": "$10,000+",
+   "summary": "IGM Media is looking for AI filmmakers for generative and hybrid (live action plus AI) entertainment projects."
+  },
+  {
+   "id": "003",
+   "company": "Storyforge Imaginarium",
+   "title": "AI filmmaker for a photoreal feature film",
+   "tags": [
+    "Feature film · ongoing, part or full-time",
+    "Rate: you quote",
+    "Apply by Jan 10, 2027"
+   ],
+   "pay": "Rate: you quote",
+   "summary": "Generation, prompting, character design, world building and editing, with consistent characters and voices across a full-length film. Put your rate and references in your note."
+  }
+ ]
+}
