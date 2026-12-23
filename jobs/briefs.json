@@ -1,0 +1,43 @@
+{
+ "built": "2026-12-23",
+ "source": "Website Pages/jobs-gigs-page.html (#briefs)",
+ "page": "https://aifilmmakersdirectory.com/pages/jobs-gigs#briefs",
+ "briefs": [
+  {
+   "id": "002",
+   "company": "IGM Media",
+   "title": "Gen AI and hybrid AI entertainment projects",
+   "tags": [
+    "Entertainment",
+    "$10,000+",
+    "Deadline flexible"
+   ],
+   "pay": "$10,000+",
+   "summary": "IGM Media is looking for AI filmmakers for generative and hybrid (live action plus AI) entertainment projects."
+  },
+  {
+   "id": "003",
+   "company": "Storyforge Imaginarium",
+   "title": "AI filmmaker for a photoreal feature film",
+   "tags": [
+    "Feature film · ongoing, part or full-time",
+    "Rate: you quote",
+    "Apply by Jan 10, 2027"
+   ],
+   "pay": "Rate: you quote",
+   "summary": "Generation, prompting, character design, world building and editing, with consistent characters and voices across a full-length film. Put your rate and references in your note."
+  },
+  {
+   "id": "004",
+   "company": "1stMover.ai",
+   "title": "AI Cinematic Video Director, American Football",
+   "tags": [
+    "Ad / commercial · ongoing, part-time",
+    "Commission only · no fee yet",
+    "US independents only"
+   ],
+   "pay": "Commission only · no fee yet",
+   "summary": "Three 60-second American football films at cinematic quality to start: convincing game action, crowd and collision sound, consistent players and uniforms, strong camera work and real emotion. Not explainer videos. No fee yet: pay is commission on sales. 1stMover.ai says it could reach $50K+ a year, depending on sales."
+  }
+ ]
+}
